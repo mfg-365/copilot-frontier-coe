@@ -1,13 +1,133 @@
 {
-  "generatedAt": "2026-11-25T20:55:55.746Z",
+  "generatedAt": "2026-11-28T19:25:55.023Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 771,
+  "totalCopilotFeatures": 772,
   "counts": {
-    "inDevelopment": 41,
+    "inDevelopment": 40,
     "rollingOut": 6,
-    "launched": 13
+    "launched": 14
   },
   "items": [
+    {
+      "id": 578862,
+      "title": "Microsoft Viva: Access Management for Copilot Analytics",
+      "description": "<p>Admins can now manage who has access to Viva Insights - Copilot Analytics, and what they can do, directly in the product. The new Access Management experience brings role assignment and permissions into one place for Global administrators, AI administrators and Viva Insights administrators, instead of managing access across Viva Feature Access Management (VFAM) settings in the Microsoft 365 admin center and in-product Manager Settings. Admins create access policies that combine a permission set, which defines what users can do, with a partition, which defines the population and datasets users can see. Policies can be assigned to individual users, Microsoft Entra security groups or, for group managers, organizational attributes. Existing role assignments continue to work, and users are automatically moved to system-defined access policies.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Viva"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578862"
+    },
+    {
+      "id": 577177,
+      "title": "Excel: Edit with Copilot in Excel on iPhone",
+      "description": "<p>Edit with Copilot makes it easier to edit and transform your Excel workbooks on your phone using natural language. Copilot can continue working on your task even when you move away from the app, so you can come back when the work is ready. Chat mode also remains available when you want to ask questions and get insights without making changes to your workbook.</p>",
+      "status": "Launched",
+      "products": [
+        "Excel"
+      ],
+      "platforms": [
+        "iOS"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "October CY2026",
+      "preview": "",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577177"
+    },
+    {
+      "id": 573698,
+      "title": "Outlook: Copilot Chat available in shared and delegate mailboxes",
+      "description": "<p>Shared mailbox users and delegates with read and manage (full access) and/or mail folder-level permission will now be able to access Copilot Chat directly from their shared and delegate mailboxes in classic Outlook, when added as a <a href=\"https://support.microsoft.com/en-us/outlook/sharing/open-and-use-a-shared-mailbox-in-outlook\">resource</a>.</p>",
+      "status": "Rolling out",
+      "products": [
+        "Outlook"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "November CY2026",
+      "preview": "",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=573698"
+    },
+    {
+      "id": 571888,
+      "title": "Power Apps: Model-driven applications in Business Apps in Work IQ",
+      "description": "<p>Power Apps model-driven apps are now available as Business Apps in Work IQ. They can be accessed through the Work IQ (Preview) tool in Copilot Studio or through a natural-language chat experience powered by Work IQ MCP. In either experience, natural-language prompts let users list and read records or create, update, and delete them. For create and update, Work IQ maps supplied values to the appropriate app fields. Before a change is submitted, the proposed values require explicit user confirmation.</p>",
+      "status": "Launched",
+      "products": [
+        "Power Apps"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "September CY2026",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571888"
+    },
+    {
+      "id": 557673,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot can edit your document by default in Word",
+      "description": "<p>The default chat experience with Copilot in Word now allows Copilot to directly edit your document. All changes made by Copilot are fully reviewable and reversible, and users can turn this experience off if needed.</p>",
+      "status": "Launched",
+      "products": [
+        "Word",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "March CY2026",
+      "preview": "",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=557673"
+    },
+    {
+      "id": 543241,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot Chat] Agent mode in Word enables conversational support to create, edit and refine document content from chat",
+      "description": "<p>Available for M365 users without a M365 Copilot license. From Chat, you can use natural language to generate and direct edits to new and existing documents, when in an Edit mode. In this mode, Copilot will ask clarifying questions if needed, and after making changes will recap actions take and recommended next steps. Changes to the document are supported with controls in the document canvas to review changes made.</p>",
+      "status": "Launched",
+      "products": [
+        "Word",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "Current Channel",
+        "General Availability"
+      ],
+      "availability": "February CY2026",
+      "preview": "",
+      "modified": "2026-11-26T00:16:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=543241"
+    },
     {
       "id": 581772,
       "title": "Dynamics 365 Human Resources: Agent onboarding for new employees",
@@ -1132,129 +1252,6 @@
       "preview": "",
       "modified": "2026-11-11T00:53:22",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503767"
-    },
-    {
-      "id": 510100,
-      "title": "Microsoft 365 app: Add Search results as references to your Copilot Notebooks in the M365 Copilot app",
-      "description": "<p>Users can quickly add a Search result as a reference to a Copilot Notebook within the M365 Copilot app.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft 365 app"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "April CY2026",
-      "preview": "",
-      "modified": "2026-11-11T00:53:22",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=510100"
-    },
-    {
-      "id": 571157,
-      "title": "Microsoft Purview: DSPM-Copilot Readiness and Data Explorer",
-      "description": "<p>We’re introducing the new readiness for Microsoft Copilot and data explorer experiences in Microsoft Purview Data Security Posture Management (DSPM). These new capabilities provide data security teams with greater visibility into their organization’s data security posture and help them assess risks, investigate findings, and prioritize remediation.</p> <p>The readiness for Microsoft Copilot experience in Purview DSPM helps organizations assess and improve their data readiness for Microsoft Copilot. It brings together insights into sensitive data exposure, oversharing, and protection coverage, helping security teams identify risks and assess progress toward a more secure Microsoft Copilot deployment.</p> <p>The new data explorer experience in Purview DSPM provides a centralized investigation experience that helps organizations understand where sensitive data exists across sites, review site-level access, and explore relevant data through preset views. It brings together sites, sensitive data, and preset views, to support more efficient investigations and reduce context switching.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571157"
-    },
-    {
-      "id": 569212,
-      "title": "Microsoft Copilot (Microsoft 365): Federated Copilot Connectors in Microsoft 365 Copilot",
-      "description": "<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569212"
-    },
-    {
-      "id": 569208,
-      "title": "SharePoint: HTML pages",
-      "description": "<p>Create HTML with Copilot in SharePoint or upload your own HTML from another source. Once stored in the pages library, you can render HTML as a page in SharePoint, make additional edits, and share with your audience. HTML gives you new ways to present your content beautifully alongside our existing ASPX pages.</p>",
-      "status": "Rolling out",
-      "products": [
-        "SharePoint",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569208"
-    },
-    {
-      "id": 566703,
-      "title": "Microsoft Edge: Upgraded Copilot new tab page",
-      "description": "<p>Search, chat, and explore the web from one search box with Copilot-suggested actions and curated work content to help your users get things done faster on the Copilot new tab page. Users will see upgraded Copilot new tab page functionality and features.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Edge",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "September CY2026",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566703"
-    },
-    {
-      "id": 564607,
-      "title": "Microsoft Copilot (Microsoft 365): MCP-Based Agent Enablement for U.S. Government Clouds",
-      "description": "<p>We’re introducing support for Model Context Protocol (MCP)-based agents in Microsoft 365 Copilot . This update enables developers to build Copilot agents using MCP servers and allows users to interact with these agents using familiar experiences. This change supports extensibility and improves agent capabilities for organizations.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "June CY2026",
-      "preview": "",
-      "modified": "2026-11-11T00:52:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=564607"
     }
   ]
 }
