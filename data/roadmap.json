@@ -1,13 +1,387 @@
 {
-  "generatedAt": "2026-12-08T01:03:42.547Z",
+  "generatedAt": "2026-12-11T05:06:03.286Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 779,
+  "totalCopilotFeatures": 777,
   "counts": {
-    "inDevelopment": 41,
-    "rollingOut": 6,
-    "launched": 13
+    "inDevelopment": 34,
+    "rollingOut": 5,
+    "launched": 21
   },
   "items": [
+    {
+      "id": 551195,
+      "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
+      "description": "<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-11T00:14:16",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=551195"
+    },
+    {
+      "id": 558341,
+      "title": "Microsoft Teams: Facilitator detects and answers questions",
+      "description": "<p>Facilitator now automatically detects open questions raised during a Teams meeting and offers to help answer them using web search. When a participant asks a question (e.g., “What is an LLM?”) and no one answers, Facilitator posts a prompt offering to find an answer. Participants can select “Yes” to have the agent retrieve and share the information.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-11T00:14:03",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=558341"
+    },
+    {
+      "id": 567668,
+      "title": "SharePoint: Personal Skills in Copilot in SharePoint",
+      "description": "<p>Create your own personal skills in Copilot in SharePoint and use them anywhere you work. Personal skills travel with you across SharePoint sites and OneDrive—so a skill like document generation works everywhere without recreating it per site. You own your skills, saved as a markdown file in your OneDrive.</p>",
+      "status": "Launched",
+      "products": [
+        "SharePoint"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2026",
+      "preview": "August CY2026",
+      "modified": "2026-12-11T00:12:21",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567668"
+    },
+    {
+      "id": 567669,
+      "title": "SharePoint: Enterprise store plugins in Copilot in SharePoint",
+      "description": "<p>Copilot in SharePoint now supports plugins from your enterprise store. A plugin can bundle skills, MCP servers, and other capabilities that extend what Copilot can do. Any plugin made available to your organization, whether installed tenant-wide by an admin or added by you, works directly in Copilot in SharePoint, all governed by your M365 admin.</p> <p>For example, your organization can publish a company-wide accessibility plugin once and have it work consistently across all agentic products, including Copilot in SharePoint, so everyone gets the same accessible experience wherever they work.</p>",
+      "status": "Launched",
+      "products": [
+        "SharePoint"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2026",
+      "preview": "August CY2026",
+      "modified": "2026-12-11T00:12:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567669"
+    },
+    {
+      "id": 574106,
+      "title": "SharePoint: AI input widget and content preview in Copilot",
+      "description": "<p>With this new capability, users of Copilot in SharePoint will be able to view saved and unsaved preview content side by side with chat. Users will also be able to interact with created HTML forms and confirm responses to send to chat.</p>",
+      "status": "Launched",
+      "products": [
+        "SharePoint"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "November CY2026",
+      "preview": "",
+      "modified": "2026-12-11T00:06:08",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=574106"
+    },
+    {
+      "id": 575287,
+      "title": "Microsoft Purview: Data Loss Prevention-Admin Units Support for Copilot & Cowork DLP",
+      "description": "<p>Microsoft Purview Data Loss Prevention is extending Administrative Units support to Microsoft 365 Copilot, Copilot Chat, and Cowork. This enables organizations to delegate management of supported Copilot DLP policies to administrators within their assigned Administrative Units, supporting regional, departmental, and regulatory boundaries without granting tenant-wide policy-management permissions. Existing tenant-wide policies continue to apply, and configuration is optional for organizations choosing to use Administrative Unit (AU)-scoped management.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "October CY2026",
+      "modified": "2026-12-11T00:05:32",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=575287"
+    },
+    {
+      "id": 577841,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot app mode handoffs",
+      "description": "<p>The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after they send a prompt in Chat, with an explanation of the better-fit mode and an option for the user to switch to the suggested mode. Their chat conversation will be attached to the prompt in the new mode to maintain context.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "November CY2026",
+      "preview": "",
+      "modified": "2026-12-11T00:05:10",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577841"
+    },
+    {
+      "id": 582070,
+      "title": "Microsoft Copilot (Microsoft 365): Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
+      "description": "<p>Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language – such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" – and Copilot opens the right pages, applies filters, and summarizes key insights.</p> <p>This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions.</p> <p>Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers – cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data.</p> <p>The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Finance and Operations cross-app"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "July CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-11T00:03:54",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582070"
+    },
+    {
+      "id": 583087,
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "status": "In development",
+      "products": [
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-11T00:03:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583087"
+    },
+    {
+      "id": 583086,
+      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
+      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+      "status": "In development",
+      "products": [
+        "SharePoint",
+        "SharePoint Syntex",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-11T00:03:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583086"
+    },
+    {
+      "id": 583107,
+      "title": "Microsoft Copilot (Microsoft 365): Copilotforce - Salesforce Plugin launched in Microsoft 365 Copilot",
+      "description": "<p>Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-11T00:02:46",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583107"
+    },
+    {
+      "id": 583106,
+      "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
+      "description": "<p>When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.</p>",
+      "status": "In development",
+      "products": [
+        "SharePoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583106"
+    },
+    {
+      "id": 582978,
+      "title": "Microsoft Edge: Skills Recorder",
+      "description": "<p>Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Edge",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582978"
+    },
+    {
+      "id": 577399,
+      "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+      "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
+    },
+    {
+      "id": 569018,
+      "title": "PowerPoint: Skills in Brand Kit",
+      "description": "<p>Upload skill (.md file) in Brand Kit and use within PPT Copilot</p>",
+      "status": "Launched",
+      "products": [
+        "PowerPoint",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "October CY2026",
+      "preview": "",
+      "modified": "2026-12-10T00:09:47",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569018"
+    },
+    {
+      "id": 577548,
+      "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
+      "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2026",
+      "preview": "November CY2026",
+      "modified": "2026-12-09T00:44:05",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548"
+    },
+    {
+      "id": 576851,
+      "title": "Dynamics 365 Customer Service: Copilot and AI innovation - Use Copilot Cowork to orchestrate insights and actions for representatives",
+      "description": "<p>The plugin in Copilot Cowork is available out of the box for service representatives. They can use the Customer Service skills after the administrator enables the plugin for them in Cowork settings. The key capabilities are as follows:</p> <ul> <li><strong>Prioritizes and enriches cases</strong>: Surfaces highest-attention cases with suggested next actions.</li> <li><strong>Reviews for criticality and severity</strong>: Flags cases where severity mismatches actual urgency signals.</li> <li><strong>Briefs case at intake</strong>: One-screen customer, history, prior cases, and SLA snapshot.</li> <li><strong>Summarizes root cause and resolution</strong>: Proposes likely cause and ranked next-step resolutions.</li> <li><strong>Matches knowledge articles</strong>: Matches top articles, flags gaps, updates stale content.</li> <li><strong>Drafts replies</strong>: Generates template-based customer email replies for CSR review.</li> <li><strong>Handles escalations and handoffs</strong>: Detects triggers and assembles escalation packet for next owner.</li> </ul> <p>Business Value:</p> <p>The Customer Service plugin in Copilot Cowork helps service teams boost productivity at scale by offloading complex, multi-step case workflows. It ensures every action is grounded in the right Dynamics 365 environment and enriched with Microsoft 365 context, eliminating manual lookup.<br> The custom skills allow teams to tailor Cowork to their workflows, knowledge sources, and triage rules for more precise assistance. The built-in checkpoints provide human-in-the-loop governance, ensuring accuracy, compliance, and trust before any changes are committed.</p> <h2>Availability</h2> <table> <thead> <tr> <th>Field</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Release Channel</td> <td>Monthly</td> </tr> <tr> <td>Version</td> <td>2026 Release Wave 1</td> </tr> <tr> <td>Applies to</td> <td>Model-driven apps</td> </tr> <tr> <td>Feature Scope</td> <td>Users (enabled by admins or makers)</td> </tr> </tbody> </table>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Customer Service"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "June CY2026",
+      "preview": "May CY2026",
+      "modified": "2026-12-09T00:44:05",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576851"
+    },
+    {
+      "id": 581796,
+      "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
+      "description": "<p>Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names.</p> <p>Design planning models. Model owners and FP&amp;A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models.</p> <p>Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions.</p> <p>When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries.<br> Each change is shown to the user for review and approval before it is applied. Unsupported requests are declined.</p> <p>Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges.</p>",
+      "status": "In development",
+      "products": [
+        "Dynamics 365 Finance"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "May CY2027",
+      "preview": "March CY2027",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581796"
+    },
     {
       "id": 582104,
       "title": "Microsoft Copilot (Microsoft 365): Add Microsoft 365 Copilot to Teams workflows",
@@ -27,10 +401,265 @@
       "releasePhase": [
         "General Availability"
       ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582104"
+    },
+    {
+      "id": 578068,
+      "title": "Dynamics 365 Business Central: Copilot and agents - Envision and design AI agents in Business Central",
+      "description": "<h3>AI agents in Business Central</h3> <p>Business Central introduces AI agents to help users automate repetitive tasks and make business processes more intelligent and efficient. These agents act as specialized assistants that understand context, handle structured data, and collaborate with users to complete end-to-end workflows. For example, the Sales Order Agent simplifies order creation by transforming natural language or email instructions into complete sales documents, while the Payables Agent streamlines vendor invoice processing by extracting key details from incoming invoices and matching them to purchase orders—all reducing manual effort and freeing users to focus on higher-value work.</p> <p>The agent runtime that powers these built-in agents provides core capabilities that enable the use of agentic AI within Business Central. AI agents are defined, configured, activated, and run directly inside the familiar Business Central environment—leveraging the same security model, administration tools, and user experience as the rest of the product. Results are displayed in-context, with intuitive navigation to related data and entities, allowing users to control the agents through the interface they already know. This consistency dramatically reduces the learning curve, builds trust, and ensures efficiency when working with AI agents.</p> <p>The agent runtime ensures that every step taken by an agent is traceable and operates strictly within the access boundaries (permissions) assigned during configuration. It provides a timeline view of all agent activities, allowing users to review what happened and why—enabling a true human-in-the-loop experience. The runtime can also memorize relevant data during execution, use it in subsequent steps, and request additional instructions in natural language when user input is needed. It helps ensure that sensitive operations always require explicit user review and consent, supporting full transparency and control.</p> <p>Business Central business processes are inherently multistep, stateful, and financially consequential. The agent layer must be able to interact with a broad set of ERP capabilities and data, sequence operations with a high degree of accuracy across dependent steps, handle the data respecting permissions, company, environment, and tenant boundaries, provide a contextual audit trail, and keep humans in the loop.</p> <p>Business Central agentic strategy intentionally separates deep, well controlled, in-context and transparent execution within the product from cross-system orchestration. Business Central agents form the foundational layer inside the product, exposing well-defined agent capabilities that in the future will be possible to surface as MCP tools and consume by Declarative Agents in Microsoft Copilot Studio and Microsoft 365. This layered approach enables Business Central-tuned, transparent, managed execution at the ERP core processes, while allowing higher-level Declarative Agents to orchestrate end-to-end business processes across products.</p> <h3>Designing agents</h3> <p>The new in-product experience for designing agents that automate Business Central processes is made available with AI Development Toolkit for Business Central. The experience offers a low-risk environment for envisioning and prototyping new AI agents tailored to your own business scenarios—extending the same agent runtime capabilities used by built-in Business Central agents.</p> <p>Built for rapid iteration, the designing experience lets you create and refine custom agents using natural language instructions, define their behavior, test agent profiles and permissions, and safely experiment with Business Central data in a sandbox environment. This approach empowers partner personas like consultants, product owners, and domain experts, as well as developers and even power users, to explore new scenarios, validate ideas, and build confidence in their agents before moving to production. Whether you aim to automate repetitive business processes, streamline data processing, or deliver proactive insights, the agent design experience gives you the tools to bring your vision to life.</p> <h3>Agent instructions</h3> <p>At the core of every agent are its goals and instructions, defined in natural language. Writing agent instructions is similar to writing prompts for large language models, so you can apply general prompt-writing best practices—and even use tools like Copilot to optimize them. The agent design experience includes a simple editor to help you define, refine, and test these instructions efficiently.</p> <h3>Invoking your agent</h3> <p>You can invoke your agent by manually creating a task for it. When doing so, you can include an additional message that provides specific details or context to complement the agent’s core instructions. Although the ability to design your own agents is in public preview, there aren't yet any built-in integrations to automatically trigger these custom agents based on incoming emails, events, or scheduled recurrences (this can be done by professional developers using the APIs available in the AI Development Toolkit). However, you can simulate these scenarios by including the email header and body in the task message to mimic incoming emails, or by manually triggering the agent to emulate event, UI action, or time-based runs.</p> <h3>Troubleshooting</h3> <p>When running the agent tasks in the designing experience, you can access detailed diagnostic views to help you understand and tune the agent execution. Since an agent’s decisions depend on its instructions, available data, and language model reasoning, you can review execution logs to see its inputs, reasoning process, and outputs. This helps you identify where uncertainty occurred and why specific decisions were made to adjust your agent instructions.</p> <h3>Importing and exporting agents</h3> <p>To make it easy to back up or move custom agents across sandbox environments, the in-product experience allows you to import and export agent definitions. These definitions are stored as simple JSON files containing properties such as agent identity, instructions, assigned profiles, and permissions. We recommend storing these files in a source control system like GitHub to track changes and maintain version history.</p> <h3>Responsible AI</h3> <p>Agents built using the agent design experience adhere to Microsoft’s Responsible AI principles, helping you ensure agent compliance, fairness, and safety.</p> <h3>Billing</h3> <p>As with the built-in Sales Order and Payables agents, custom agents consume Copilot credits as they perform their steps. Credits can be provisioned through prepaid or pay-as-you-go models, providing flexible cost management as your AI usage scales.</p> <p>Business Value:</p> <p>Agents in Business Central are AI-powered team assistants that go beyond traditional automation. Unlike static workflows or hard-coded AL logic, agents can interpret high-level business goals expressed in natural language and translate them into actionable steps. They reason over Business Central data, make informed decisions within defined boundaries, and collaborate with users through human-in-the-loop approvals for critical operations.</p> <p>The benefits are substantial: agents reduce manual effort by automating repetitive or complex tasks, allowing users to focus on higher-value activities. They adapt to dynamic business scenarios that can't always be anticipated during development, offering flexibility that traditional automation lacks. Most importantly, agents operate transparently: every action is logged, permissions are rigorously enforced, and users remain in control at all times.</p> <p>This combination of intelligence, adaptability, and accountability makes agents a cornerstone of the next generation of ERP experiences. With the agent design experience, we're taking the first steps toward enabling you to build your own custom Business Central agents.</p> <p>Enabled for:</p> <p>Enabled by admins/makers/marketers for end users</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Business Central"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "April CY2027",
+      "preview": "February CY2026",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578068"
+    },
+    {
+      "id": 570651,
+      "title": "Work IQ: Real Time Transcripts",
+      "description": "<p>Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)",
+        "Work IQ"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "December CY2026",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570651"
+    },
+    {
+      "id": 576837,
+      "title": "Dynamics 365 Contact Center: Unified routing - Use pick-based assignment method for work items",
+      "description": "<p>Use the <strong>No auto assignment</strong> method for queues in Copilot Service admin center when you want routed conversations to remain unassigned after they enter a queue. Instead of being assigned automatically, conversations stay in the queue until a service representative picks them up from their Inbox or a supervisor assigns them manually.</p> <p>This assignment method supports a pick-based work distribution model, giving supervisors and service representatives greater control over how work is handled. Unlike the push-based model used by other out-of-the-box assignment methods, which automatically assign conversations based on representative availability and capacity, the no auto assignment method allows teams to review incoming work and decide who should handle it. This approach is well suited for organizations that prefer manual oversight, specialized work selection, or supervisor-managed assignments.</p> <p>Business Value:</p> <p>Improve operational control and consistency by enabling service representative-led work distribution. Conversations remain available in the queue until manually assigned by supervisors or picked by representatives, helping teams handle specialized, regulated, or sensitive interactions effectively.</p> <p>Enabled for:</p> <p>Enabled by admins/makers/marketers for end users</p> <h2>Availability</h2> <table> <thead> <tr> <th>Field</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Release Channel</td> <td>Not applicable</td> </tr> <tr> <td>Version</td> <td>Generally Available</td> </tr> <tr> <td>Applies to</td> <td>Model-driven apps</td> </tr> <tr> <td>Feature Scope</td> <td>Admins or makers</td> </tr> </tbody> </table>",
+      "status": "Launched",
+      "products": [
+        "Dynamics 365 Contact Center"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "August CY2026",
+      "preview": "",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576837"
+    },
+    {
+      "id": 576746,
+      "title": "Dynamics 365 Contact Center: Unified routing - Assign conversation to expert who engaged with the customer previously",
+      "description": "<p>Assign to a previously engaged or preferred expert leverages historical interaction context, queue membership alignment, and expert availability, to ensure customers are reconnected with experts who already understand their issue. When the previous or preferred expert is unavailable, assignments seamlessly fall back to the next best qualified expert, preserving service levels and reliability. This capability reduces repeat explanations, accelerates resolution times, and improves customer satisfaction, helping businesses lower cost to serve while delivering more consistent, personalized support experiences at scale. Administrators define assignment logic using natural language-based playbooks in conversation orchestration, with configurable lookback period to determine the time range until when the system should look for a previously engaged expert.</p> <p>For asynchronous conversations, administrators can also choose to reconnect customers with the same expert by checking the expert’s current presence status and honoring active conversation limits, ensuring returning conversations are assigned only when the expert has capacity to engage.</p> <p>Business Value:</p> <p>By automatically assigning customers to a previous or preferred expert, you deliver faster, more personalized support. By routing repeat or follow up conversations to the most recent or preferred expert within configurable time windows, you reduce customer repetition, improve continuity, and accelerate resolution. When the previous expert is unavailable, the system intelligently falls back to the next best qualified expert, ensuring service levels are maintained. This leads to lower handling times, higher customer satisfaction, and improved expert efficiency.</p> <p>Enabled for:</p> <p>Enabled by admins/makers/marketers for end users</p> <h2>Availability</h2> <table> <thead> <tr> <th>Field</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Release Channel</td> <td>Not applicable</td> </tr> <tr> <td>Version</td> <td>Generally available</td> </tr> <tr> <td>Applies to</td> <td>Model-driven apps</td> </tr> <tr> <td>Feature Scope</td> <td>Admins or makers</td> </tr> </tbody> </table>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)",
+        "Dynamics 365 Contact Center"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "October CY2026",
+      "preview": "June CY2026",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576746"
+    },
+    {
+      "id": 571637,
+      "title": "Microsoft Copilot (Microsoft 365): Copilot Cowork for GCC",
+      "description": "<p>Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "November CY2026",
+      "preview": "",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571637"
+    },
+    {
+      "id": 570427,
+      "title": "Microsoft Teams: Meeting Shared Files",
+      "description": "<p>The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill functionality.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570427"
+    },
+    {
+      "id": 566322,
+      "title": "OneNote: Multimodal capture in Copilot Notebooks (Windows)",
+      "description": "<p>Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured notes with key insights, decisions, and action items, in a Copilot Notebook of your choice</p>",
+      "status": "Rolling out",
+      "products": [
+        "OneNote",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566322"
+    },
+    {
+      "id": 560538,
+      "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
+      "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br> #copilotcontrolsystem</p>",
+      "status": "Rolling out",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "May CY2026",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=560538"
+    },
+    {
+      "id": 558933,
+      "title": "Microsoft Teams: AI-generated meeting memory for knowledge retention (formerly AI-generated meeting archive)",
+      "description": "<p>Teams will store AI-generated meeting memory files for meetings where Intelligent Recap was turned on, allowing Copilot (and Facilitator) to retain key insights from meetings beyond transcript retention periods and when a transcript was not saved. This enables Copilot to continue answering questions about past meetings even after the transcript expires or the meeting is over. Admins can also configure how long this AI-generated meeting memory file is stored.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "February CY2027",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=558933"
+    },
+    {
+      "id": 557561,
+      "title": "Microsoft Edge: Auto-open Copilot side pane for Outlook links",
+      "description": "<p>When users open links from Outlook, Microsoft Edge can automatically open the Copilot side pane to provide contextual insights and actionable suggestion chips based on email and destination content - such as highlighting key points, and recommending next actions - without disrupting the browsing flow. This experience helps users quickly understand content, take action with fewer steps, and get more value from Copilot while extending productive browsing time in Edge. Admins can control availability to this feature using the M365LinksAutoOpenCopilotEnabled policy.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Edge"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
       "availability": "February CY2027",
       "preview": "",
-      "modified": "2026-12-08T00:19:29",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582104"
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=557561"
+    },
+    {
+      "id": 500872,
+      "title": "Microsoft Copilot (Microsoft 365): Export Copilot metrics in the Copilot Dashboard",
+      "description": "<p>This enables users to export row-level Copilot metrics from the Copilot Dashboard for reporting and deeper analysis.</p>",
+      "status": "Rolling out",
+      "products": [
+        "Microsoft Viva",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "October CY2026",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=500872"
+    },
+    {
+      "id": 503955,
+      "title": "Microsoft Copilot (Microsoft 365): Updates to Memory and Personalization in Microsoft 365 Copilot",
+      "description": "<p>Copilot now uses chat history to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "December CY2025",
+      "preview": "November CY2025",
+      "modified": "2026-12-09T00:12:07",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503955"
     },
     {
       "id": 582700,
@@ -115,49 +744,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578859"
     },
     {
-      "id": 577841,
-      "title": "Microsoft Copilot (Microsoft 365): Copilot app mode handoffs",
-      "description": "<p>The Chat experience in the Copilot app will suggest a better-fit mode based on the user's prompt, if applicable. For example, it will suggest Cowork or other supported modes as they become available. Users will see a suggestion card after they send a prompt in Chat, with an explanation of the better-fit mode and an option for the user to switch to the suggested mode. Their chat conversation will be attached to the prompt in the new mode to maintain context.</p>",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-12-08T00:18:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577841"
-    },
-    {
-      "id": 570427,
-      "title": "Microsoft Teams: Meeting Shared Files",
-      "description": "<p>The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill functionality.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview",
-        "Targeted Release"
-      ],
-      "availability": "February CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-08T00:18:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570427"
-    },
-    {
       "id": 569215,
       "title": "OneDrive: Improved capabilities for files with Copilot in OneDrive Web",
       "description": "<p>With improved Copilot file skills in OneDrive, you can go from files to finished work directly from chat. Copilot helps you find the right content, analyze files and data, create polished outputs like summaries, dashboards, and presentations, and collaborate by saving or sharing the results from OneDrive.</p>",
@@ -177,26 +763,6 @@
       "preview": "August CY2026",
       "modified": "2026-12-08T00:18:46",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569215"
-    },
-    {
-      "id": 566322,
-      "title": "OneNote: Multimodal capture in Copilot Notebooks (Windows)",
-      "description": "<p>Capture on Windows helps you bring conversations and ideas from meetings, brainstorming sessions, and everyday work into Copilot Notebooks. Capture audio, images, and notes in one experience, then let Copilot turn them into structured notes with key insights, decisions, and action items, in a Copilot Notebook of your choice</p>",
-      "status": "In development",
-      "products": [
-        "OneNote",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-08T00:18:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566322"
     },
     {
       "id": 547749,
@@ -339,27 +905,6 @@
       "preview": "",
       "modified": "2026-12-04T23:19:00",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=578070"
-    },
-    {
-      "id": 577548,
-      "title": "Microsoft Copilot (Microsoft 365): Agent 365 Business Analytics experience",
-      "description": "<p>Agent 365 Business Analytics brings AI spend, usage, and value together in one place, helping leaders understand where AI investment is going, what value it’s delivering, and where to invest next. Explore cost across services, models, agents, and users, understand the business use cases AI supports and the value it creates, and forecast future spend to make more informed investment decisions.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "December CY2026",
-      "preview": "November CY2026",
-      "modified": "2026-12-04T23:18:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577548"
     },
     {
       "id": 576754,
@@ -714,555 +1259,6 @@
       "preview": "December CY2026",
       "modified": "2026-12-04T00:17:04",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867"
-    },
-    {
-      "id": 570671,
-      "title": "Work IQ: Granular MCP policies",
-      "description": "<p>Provide granular policies that restrict MCP access to trusted platforms, workloads, and supported operations.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "February CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570671"
-    },
-    {
-      "id": 570866,
-      "title": "Work IQ: Execute (Recipes)",
-      "description": "<p>Enable agents to execute reusable Work IQ recipes that coordinate supported tools and actions.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "February CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570866"
-    },
-    {
-      "id": 570672,
-      "title": "Work IQ: Human in the loop",
-      "description": "<p>Allow agents and agent flows to pause for human input or approval before continuing.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570672"
-    },
-    {
-      "id": 570651,
-      "title": "Work IQ: Real Time Transcripts",
-      "description": "<p>Enable applications and agents to access Microsoft Teams meeting transcripts in real time for assistance and insights.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)",
-        "Work IQ"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "December CY2026",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570651"
-    },
-    {
-      "id": 570852,
-      "title": "Work IQ: A2A and MCP elicitation",
-      "description": "<p>Enable A2A and MCP tasks to request missing information or authorization and then resume.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570852"
-    },
-    {
-      "id": 570851,
-      "title": "Work IQ: A2A and MCP long running tasks",
-      "description": "<p>Enable durable long-running A2A and MCP tasks with progress tracking, later result retrieval, and cancellation.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570851"
-    },
-    {
-      "id": 570673,
-      "title": "Work IQ: Retrieve",
-      "description": "<p>Enable agents to retrieve relevant Microsoft 365 content and context through Work IQ.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "October CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570673"
-    },
-    {
-      "id": 570966,
-      "title": "Microsoft Copilot (Microsoft 365): Audio Overview updates in Copilot Notebooks",
-      "description": "<p>We're rolling out new capabilities for Copilot Notebook audio overview that make it easier to navigate longer content with topic-based episodes, new audio formats such as Critique and Debate, support enterprise information protection with sensitivity labels, and expand audio overview context to more content types.</p>",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft 365",
-        "OneNote",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "October CY2026",
-      "preview": "October CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570966"
-    },
-    {
-      "id": 570853,
-      "title": "Work IQ: Custom agents + 3P calls",
-      "description": "<p>Enable Work IQ to invoke custom agents and agents that call supported third-party tools.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570853"
-    },
-    {
-      "id": 561208,
-      "title": "Microsoft Purview: Data Lifecycle Management – Archive SharePoint files under retention",
-      "description": "<p>We are introducing file archiving support in SharePoint Online, utilizing this feature administrators can seamlessly include archiving actions within their existing data retention policies. This means that, in addition to keeping or deleting data, admins can now leverage Purview DLM to archive files according to organizational requirements, ensuring comprehensive governance across all stages of the content lifecycle in SharePoint Online. Retention based file archiving moves inactive content to low-cost storage, lowering costs with no compromise on Compliance, keeping data discoverable and making Copilot results highly relevant.</p>",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "December CY2026",
-      "preview": "September CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=561208"
-    },
-    {
-      "id": 571885,
-      "title": "Word: legal plugin",
-      "description": "<p>Understand, summarize, edit, review and draft legal documents with Copilot in Word.</p>",
-      "status": "In development",
-      "products": [
-        "Word",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "April CY2026",
-      "modified": "2026-12-02T23:58:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571885"
-    },
-    {
-      "id": 577401,
-      "title": "Microsoft Teams: Facilitator in GCC",
-      "description": "<p>Facilitator is coming to Microsoft Teams meetings in GCC. The Facilitator agent can help capture notes in real time, answers questions about the meeting, and help keep the agenda and discussion on track. A Microsoft 365 Copilot license is required to use Facilitator.</p>",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-02T23:58:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577401"
-    },
-    {
-      "id": 576637,
-      "title": "Dynamics 365 Sales: Seller experiences - Clone and share Sales Development agent configuration across teams",
-      "description": "<p>As a sales leader, you can configure a Sales Development agent once, then share or clone its configuration across your organization. Distribute the agent’s playbook, guidelines, guardrails, and settings to other business units to provide a consistent experience across sales teams.</p> <p>The feature supports these capabilities:</p> <ul> <li><strong>Export a configuration</strong>: In Teams, ask the source agent to package its configuration into a file. For example, enter Export your configuration.</li> <li><strong>Import a configuration</strong>: Attach the exported file to a new agent, then ask the agent to apply the configuration.</li> <li><strong>Create a one-time copy</strong>: The copied configuration is a snapshot, not a synchronized connection. Changes made later to the source agent aren’t automatically applied to the target agent.</li> </ul> <p>Knowledge sources, such as uploaded documents, FAQs, and URLs, aren’t included in the exported configuration. Add them directly to the target agent after importing the configuration.</p> <p>Business Value:</p> <p>Scaling your sales operations just got easier. Instead of manually configuring each Sales Development agent from scratch, you can now set up an agent once with your organization's best practices and guardrails, then share or clone it across your entire team. This means faster deployment, consistent outreach to prospects, and more time for your sellers to build relationships instead of repetitive work. Whether you're expanding to new markets or rolling out agents across multiple business units, you'll maintain quality and compliance while reducing the time it takes to get your agent up and running.</p> <p>Enabled for:</p> <p>Enabled by admins/makers/marketers for end users</p> <h2>Availability</h2> <table> <thead> <tr> <th>Field</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Release Channel</td> <td>Not applicable]</td> </tr> <tr> <td>Version</td> <td>2027 release wave 1 (planned)</td> </tr> <tr> <td>Applies to</td> <td>Model-driven apps</td> </tr> <tr> <td>Feature Scope</td> <td>Users (enabled by admins or makers)</td> </tr> </tbody> </table>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Sales"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "April CY2027",
-      "preview": "August CY2026",
-      "modified": "2026-12-02T23:58:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576637"
-    },
-    {
-      "id": 498914,
-      "title": "Outlook: New Scheduling and Event Creation Experience",
-      "description": "<p>The Outlook and Teams calendars will receive an update to the scheduling and event creation experience. Additionally, new capabilities will be available in this new experience to help streamline and enhance scheduling using Copilot. #newoutlookforwindows</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Teams",
-        "Outlook",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Teams and Surface Devices",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "October CY2025",
-      "preview": "August CY2025",
-      "modified": "2026-12-02T23:58:27",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=498914"
-    },
-    {
-      "id": 582253,
-      "title": "Microsoft Copilot (Microsoft 365): Export Copilot responses to Word, Excel, PowerPoint, and PDF",
-      "description": "<p>Users can now export their chat responses to more formats, including PowerPoint, Excel, and PDF documents. Exports are now model-generated, allowing content to be transformed seamlessly across formats, making content easier to edit, share, and use across Microsoft 365.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582253"
-    },
-    {
-      "id": 582069,
-      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Organize shared workspace content into sections",
-      "description": "<p>In Copilot Workspaces, you can now group files, pages, and other content into named sections such as Planning, Research, and Deliverables. Create and reorder sections, move content between them, and expand or collapse each section as needed. Everyone in the workspace sees the same organization.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft 365 app",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582069"
-    },
-    {
-      "id": 582068,
-      "title": "Microsoft Copilot (Microsoft 365): Copilot Workspaces - Add an existing Project as a reference",
-      "description": "<p>In Copilot Workspaces, you can now link an existing Project in Copilot from \"Add content\" just like you add files and other references. Copilot in the Workspace can use supported files from the project’s context and outputs to inform chat responses in the workspace, without copying those files.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft 365 app",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582068"
-    },
-    {
-      "id": 582054,
-      "title": "Microsoft Clipchamp: Create videos from PowerPoint with Copilot",
-      "description": "<p>We're introducing a new way to transform PowerPoint presentations into engaging, shareable videos using Copilot and Clipchamp.</p> <p>Users can create videos directly from PowerPoint, making it easier to repurpose existing presentations into compelling video content.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Clipchamp"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582054"
-    },
-    {
-      "id": 581785,
-      "title": "Microsoft Power Platform governance and administration: Low-latency alerts and metrics in Monitor",
-      "description": "<p><strong>What's changing:</strong><br> Monitor can now check alert rules on business-critical resources every hour instead of once a day. When admins create an alert rule, they can set the Data review period to 1 hour for a supported metric on a specific app, flow or agent. You can edit the Data review period on an alert rule once it has been set. The rule is checked against hourly data and can fire each hour that its threshold is crossed. Admins can also switch the metric chart to an hourly view to see what happened over the last 24 hours. For example, if the success rate of an approval flow drops during the morning peak, admins hear about it within hours instead of the next day.</p> <p><strong>How this affects your organization:</strong></p> <p>Metrics and products supported in the Power Platform admin center:</p> <ol> <li>Canvas and code apps: time to interactive, app open success rate, data request latency and data request success rate</li> <li>Model-driven apps: app open success rate</li> <li>Cloud flows: success rate</li> <li>Copilot Studio agents: agent session success rate</li> </ol> <p>Metrics and products supported in the Microsoft 365 admin center:</p> <ol> <li>Copilot Managed Runtime apps: time to interactive, app open success rate, data request latency, data request success rate and app session count</li> </ol> <p>Limits: Low-latency rules apply to one resource each, with one hourly rule per resource per metric. In each experience, every tenant has up to 10 hourly rules. Hourly rules that are turned off still count toward the limit.</p> <p>These alert rules are not real time. Rules are checked hourly once data is available.</p> <p><strong>What you can do to prepare:</strong></p> <p>Pick the few resources where finding a problem the same day matters most.</p> <p>To create a rule for Power Platform assets, open Monitor in the Power Platform admin center, select a resource and choose + New alert rule. Pick a metric marked with the clock icon and set the Data review period to 1 hour.</p> <p>To create a rule for Copilot Managed Runtime apps, go to the Microsoft 365 admin center, click on Apps in the left navigation, then all Apps. Select your desired app from the list, click on \"Monitor\" in the resource pane, and then + New alert rule. Pick a metric and set Data review period to 1 hour.</p> <p>Learn more:<br> Power Platform: https://learn.microsoft.com/en-us/power-platform/admin/monitoring/alerts</p> <p>Copilot Managed Runtime apps: https://learn.microsoft.com/en-us/microsoft-365/admin/manage/apps/visibility-monitoring?view=o365-worldwide</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Power Platform governance and administration",
-        "Microsoft 365 admin center"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581785"
-    },
-    {
-      "id": 581784,
-      "title": "Microsoft Power Platform governance and administration: Export Monitor metrics via API or PAC CLI",
-      "description": "<p><strong>What's changing:</strong> Tenant admins can now export Monitor metrics out of the Power Platform admin center or the Microsoft admin center through a new Power Platform API endpoint or the Power Platform CLI (PAC CLI). The export returns daily metric totals for selected resources in OpenTelemetry (OTLP JSON) format. Admins can store the data in a location they manage and use it to:</p> <ol> <li>Keep history beyond Monitor's 30-day window</li> <li>Share insights with operations colleagues who don't have access to Monitor</li> <li>Combine Monitor data with other operational data in OpenTelemetry-compatible tools such as Datadog or Splunk</li> </ol> <p><strong>How this affects your organization:</strong><br> Supported resources: Power Apps (canvas, model-driven and code apps), Power Automate (cloud and desktop flows) and Copilot Studio agents and Copilot Managed Runtime apps.<br> What each request covers: one environment, resource type, and 1–10 resource IDs. Dates must be at least one day old and within the last 30 days.<br> What isn't included: Exports contain daily totals only, with no hourly, real-time or current-day data. Logs, recommendation text and triggered-alert records aren't included.<br> Who can export: Only tenant admins during the preview. Environment admins will be supported in a future release<br> What admins manage: Exports don't schedule themselves or deliver data anywhere. Your organization controls storage, scheduling, ingestion, retention and access to exported copies.</p> <p><strong>What you can do to prepare:</strong></p> <ol> <li>Turn on tenant-level analytics in the Power Platform admin center so that Monitor metrics are available.</li> <li>Decide where exported data will be stored, who can access it and how long it's kept.</li> <li>List the resource IDs you want to export and set up a regular export schedule.</li> </ol>",
-      "status": "In development",
-      "products": [
-        "Microsoft Power Platform governance and administration",
-        "Microsoft 365 admin center"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "February CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581784"
-    },
-    {
-      "id": 580874,
-      "title": "Microsoft Clipchamp: Copilot features and interface improvements for Clipchamp Player in web app",
-      "description": "<p>Enhancements to the Copilot experience in Clipchamp Player help deliver insights from your videos faster on the web. Ask questions, understand key information, and interact with video content through a familiar Microsoft 365 Copilot experience, all without leaving the player.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Clipchamp"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580874"
-    },
-    {
-      "id": 582254,
-      "title": "Microsoft Teams: Sensitivity label inheritance for meeting recordings and notes",
-      "description": "<p>Meeting recordings and notes now automatically inherit your meeting’s sensitivity label. When admins enable label inheritance in the sensitivity label policy, any labeled meeting applies the same label to its MP4 recording and Loop note, ensuring access controls and data handling rules carry forward consistently. This also ensures that Copilot and agent responses based on transcripts accurately reflect the meeting’s sensitivity, keeping confidential content protected end to end.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582254"
-    },
-    {
-      "id": 571299,
-      "title": "Microsoft Teams: Ask Copilot from Search on Mobile",
-      "description": "<p>Get answers without leaving search. As you type in the Teams search bar, you'll see an option to ask Copilot alongside search results. You can also select Ask Copilot from the search results page to turn your query into a Copilot conversation, helping you quickly find information, get answers, and ask follow-up questions in context.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Android",
-        "iOS"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571299"
-    },
-    {
-      "id": 569214,
-      "title": "Microsoft Teams: Copilot Chat for chats, channels, calls, and meetings in GCC, GCC High, and DoD",
-      "description": "<p>Copilot Chat will soon be available across chats, channels, calls, and meetings, helping users stay informed and catch up quickly.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569214"
-    },
-    {
-      "id": 472030,
-      "title": "Microsoft Purview compliance portal: Data Lifecycle Management - Retention based on Last Accessed for files in OneDrive and SharePoint",
-      "description": "<p>This creates the ability to apply Retention to each SharePoint or OneDrive item based on when it was last accessed by a user. #copilotcontrolsystem</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-01T23:59:32",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=472030"
-    },
-    {
-      "id": 581795,
-      "title": "Microsoft Copilot (Microsoft 365): Customize copy behavior on Copilot",
-      "description": "<h3>Customize how citations are copied</h3> <p>Choose whether citations are included when you copy a Copilot response.</p> <p>Keep <strong>Copy with sources</strong> turned on to include citations with your copied content, making it easier to preserve and reference the original sources. Turn it off when you want clean text that’s ready to paste and reuse without removing citations manually.</p> <p><strong>Copy citations is on by default</strong></p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "December CY2026",
-      "preview": "",
-      "modified": "2026-11-30T23:56:15",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581795"
     }
   ]
 }
