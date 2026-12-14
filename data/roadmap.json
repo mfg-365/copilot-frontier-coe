@@ -1,13 +1,224 @@
 {
-  "generatedAt": "2026-12-11T05:06:03.286Z",
+  "generatedAt": "2026-12-14T03:01:33.888Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 777,
+  "totalCopilotFeatures": 766,
   "counts": {
-    "inDevelopment": 34,
-    "rollingOut": 5,
-    "launched": 21
+    "inDevelopment": 32,
+    "rollingOut": 4,
+    "launched": 24
   },
   "items": [
+    {
+      "id": 580459,
+      "title": "Microsoft Purview: Data Loss Prevention-Protect sensitive files in Cowork prompts and web search",
+      "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork will now evaluate files that users upload, reference, or attach in prompts for sensitive information types (SITs). When a file matches policy, Cowork blocks processing before the file content reaches the model, and files containing sensitive information are excluded from external web search. This applies to local uploads, OneDrive and SharePoint files, file links, and cloud attachments, and supports out-of-box and custom SITs. Existing Copilot DLP policy setup in Microsoft Purview is reused, and matches are recorded in audit and Activity Explorer.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Purview"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459"
+    },
+    {
+      "id": 579901,
+      "title": "Work IQ: Enterprise profiles in Work IQ",
+      "description": "<p>We're introducing new paths in Work IQ to read the rich Microsoft 365 profile for all enterprise users. The paths /people/me, /people/byEmail and /people/byObjectId allows the Work IQ MCP to read the full rich enterprise profile from Microsoft 365 to provide enhanced responses and experiences.</p>",
+      "status": "In development",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579901"
+    },
+    {
+      "id": 570869,
+      "title": "Work IQ: Dynamic skills",
+      "description": "<p>Enable agents to select and use the most relevant skills dynamically for each request.</p>",
+      "status": "In development",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Developer"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "October CY2026",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570869"
+    },
+    {
+      "id": 577900,
+      "title": "Power Pages: Plugin support for GitHub Copilot CLI and Claude Code to create and edit traditional sites",
+      "description": "<p>The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web templates, content snippets, basic and multistep forms, lists, table permissions, web roles, and site settings, then upload changes back to their environment using the Power Platform CLI.</p>",
+      "status": "In development",
+      "products": [
+        "Power Pages"
+      ],
+      "platforms": [
+        "Developer"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "January CY2027",
+      "preview": "October CY2026",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577900"
+    },
+    {
+      "id": 577399,
+      "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+      "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "February CY2027",
+      "preview": "January CY2027",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
+    },
+    {
+      "id": 570868,
+      "title": "Work IQ: REST endpoint tools",
+      "description": "<p>Enable agents to use supported REST endpoints as tools through governed Work IQ integrations.</p>",
+      "status": "Launched",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Developer"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "October CY2026",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570868"
+    },
+    {
+      "id": 570854,
+      "title": "Work IQ: ExpandedContextIQ",
+      "description": "<p>Expand Context IQ so users can discover and select additional agents, skills, and content sources while composing prompts.</p>",
+      "status": "Launched",
+      "products": [
+        "Work IQ",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "November CY2026",
+      "preview": "October CY2026",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570854"
+    },
+    {
+      "id": 569212,
+      "title": "Microsoft Copilot (Microsoft 365): Federated Copilot Connectors in Microsoft 365 Copilot",
+      "description": "<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Desktop",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2026",
+      "preview": "",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569212"
+    },
+    {
+      "id": 564609,
+      "title": "Outlook: All Accounts view (Unified Inbox) brings your email into a single inbox view",
+      "description": "<p>The All-Accounts view, also known as Unified Inbox, lets you see emails from multiple accounts in a single inbox view in the new Outlook for Windows, without merging your mailboxes. Each account's inbox stays separate; the view brings them together so you can triage in one place. Users can read, delete, move, archive, and mark messages across accounts without switching between mailboxes. The experience integrates with Copilot for AI-assisted email workflows and supports Immersive Search for finding messages across your primary account. Advanced scenarios such as cross-account search and shared mailbox support will follow in later releases.</p>",
+      "status": "Launched",
+      "products": [
+        "Outlook"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "August CY2026",
+      "preview": "",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=564609"
+    },
+    {
+      "id": 501201,
+      "title": "Microsoft Teams: Enhanced Copilot chat summary",
+      "description": "<p>Missed many messages? Copilot will automatically generate a summary of the new messages in a chat conversation, so you can catch up quickly without reading every message.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "May CY2027",
+      "preview": "",
+      "modified": "2026-12-11T23:02:19",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=501201"
+    },
     {
       "id": 551195,
       "title": "Microsoft Copilot (Microsoft 365): Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
@@ -277,30 +488,6 @@
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582978"
     },
     {
-      "id": 577399,
-      "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
-      "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-10T00:09:47",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
-    },
-    {
       "id": 569018,
       "title": "PowerPoint: Skills in Brand Kit",
       "description": "<p>Upload skill (.md file) in Brand Kit and use within PPT Copilot</p>",
@@ -554,27 +741,6 @@
       "preview": "",
       "modified": "2026-12-09T00:12:07",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566322"
-    },
-    {
-      "id": 560538,
-      "title": "Microsoft Viva: Copilot Analytics - Export metrics from Agent Dashboard",
-      "description": "<p>Users can export de-identified, row-level agent metrics and attributes from the Agent Dashboard. Exported data provides detailed insights into agent usage and user-level agent interactions across the organization, with personal identifiers removed.<br> #copilotcontrolsystem</p>",
-      "status": "Rolling out",
-      "products": [
-        "Microsoft Viva",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "November CY2026",
-      "preview": "May CY2026",
-      "modified": "2026-12-09T00:12:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=560538"
     },
     {
       "id": 558933,
@@ -1095,170 +1261,6 @@
       "preview": "",
       "modified": "2026-12-04T23:12:05",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=515145"
-    },
-    {
-      "id": 498910,
-      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Full refresh of custom connectors datasource",
-      "description": "<p>Admins and developers can do a full refresh or sync of their datasource for Custom Connectors using Graph APIs. This also ensures that any items deleted in the source are automatically deleted during this full sync and admins do not have to use separate delete APIs to do this.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Developer",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Targeted Release"
-      ],
-      "availability": "May CY2027",
-      "preview": "",
-      "modified": "2026-12-04T23:11:53",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=498910"
-    },
-    {
-      "id": 582697,
-      "title": "Microsoft Purview: DLP for Copilot Studio agents",
-      "description": "<p>Admins can now use Microsoft Purview Data Loss Prevention (DLP) to protect sensitive data in interactions with agents built in Microsoft Copilot Studio. Create a DLP policy for the Agents location, scope it to specific agents, and block sensitive information in user prompts, agent responses, and supported tool calls and tool results. Policy matches and actions appear in DLP alerts and Activity Explorer so admins can investigate activity.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "June CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-04T23:10:09",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582697"
-    },
-    {
-      "id": 582706,
-      "title": "Microsoft Copilot (Microsoft 365): Government Cloud Support for Copilot on Edge Sidebar and Edge NTP",
-      "description": "<p>Copilot on the right hand sidepane in Edge as well as the Edge New Tab Page will support government clouds (GCC-M, GCC-H, and DoD).</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-04T23:09:16",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582706"
-    },
-    {
-      "id": 582703,
-      "title": "Outlook: Prepare with Copilot from a Meeting Invitation",
-      "description": "<p>Get ready for your meetings without leaving your inbox. When you open an email with a meeting invitation, you'll see a Copilot card at the top of the message. Tap it to get a short meeting brief of 3–4 key points based on related emails, documents and chats you can access. If you want more detail, you can continue the conversation in chat.</p>",
-      "status": "In development",
-      "products": [
-        "Outlook"
-      ],
-      "platforms": [
-        "Android",
-        "iOS",
-        "Mac"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582703"
-    },
-    {
-      "id": 582566,
-      "title": "Dynamics 365 Contact Center: Contact Center actions on AI agent non-responsiveness",
-      "description": "<p>Conversation continuity for Digital Messaging – AI agent non-response timeout rules</p> <p>This feature keeps messaging conversations from stalling when an AI agent has a glitch or fails to respond. Admins set a timer for Contact Center to monitor responsiveness from an AI agent. If an AI agent fails to respond to the customer within the allocated time, Contact Center can send informational messages and then route the conversation to human support or end it.</p> <p><strong>What it covers:</strong> Supports Copilot Studio and custom AI agents on live chat and asynchronous messaging channels.</p> <p><strong>Configurable actions:</strong> Route to a target queue, release to workstream routing (with up to five context variables), or end the conversation. Each action can send an optional message to the customer, an informational message to the service representative, or both.</p> <p><strong>Configuration:</strong> It's a new trigger, \"AI agent non-response time,\" under Timeout rules in Copilot Service admin center.</p>",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Contact Center"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "October CY2026",
-      "preview": "January CY2027",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582566"
-    },
-    {
-      "id": 582559,
-      "title": "Microsoft Purview: Data Loss Prevention - Restrict Cowork grounding on content with pre-classified sensitive info types",
-      "description": "<p>Microsoft Purview Data Loss Prevention (DLP) policies for Microsoft Cowork can now use sensitive information types (SITs) to restrict Cowork from grounding responses on files and emails that contain sensitive data. Admins can add the \"Content contains sensitive information types\" condition to a Copilot &amp; Cowork DLP policy and choose the \"Restrict Copilot from processing content\" action. Content that has already been classified with matching SITs is excluded from Cowork grounding, even when it is not labeled. This does not change the user's access to the content or its discoverability in search. The condition can be combined with existing sensitivity label conditions.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Purview"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582559"
-    },
-    {
-      "id": 579976,
-      "title": "Microsoft Copilot (Microsoft 365): Business Skill learning from your system",
-      "description": "<p>Turn the way your business works into the skills your agents use. Business Skill learning from your system transforms the expertise embedded in your existing workflows and business logic into ready-to-use business skill suggestions, tailored specifically to your organization—not generic templates. Instead of building every business skill from scratch, you can unlock the knowledge you’ve already invested in and put it to work for your agents. And you always stay in control: review each suggestion, refine it as needed, and decide when to activate it. No suggested skill becomes active without your approval. Learning analyses Power Automate flows, business process flows in your apps, Dataverse plug-ins, and Dataverse schema to uncover business procedures and rules. This helps organizations accelerate skill creation and ground agents in how their business actually works, rather than relying on generic knowledge alone.</p>",
-      "status": "In development",
-      "products": [
-        "Power Apps",
-        "Microsoft Copilot (Microsoft 365)",
-        "Work IQ"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "February CY2027",
-      "preview": "November CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=579976"
-    },
-    {
-      "id": 570867,
-      "title": "Work IQ: Listen",
-      "description": "<p>Enable agents to listen for supported Work IQ events and respond as relevant changes occur.</p>",
-      "status": "In development",
-      "products": [
-        "Work IQ",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "January CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-04T00:17:04",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570867"
     }
   ]
 }
