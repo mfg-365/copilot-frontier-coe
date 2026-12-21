@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-15T10:14:21.343Z",
+  "generatedAt": "2026-12-21T21:13:55.837Z",
   "count": 24,
   "editions": [
+    {
+      "id": "2026-W52",
+      "year": 2026,
+      "week": 52,
+      "dateLabel": "December 24, 2026",
+      "prompt": {
+        "title": "Build a project tracker",
+        "text": "From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc."
+      },
+      "tip": {
+        "app": "Loop / Pages",
+        "tip": "Promote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content."
+      },
+      "capability": {
+        "name": "Copilot Cowork",
+        "text": "Describe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.",
+        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
+      },
+      "roadmap": {
+        "title": "AI in SharePoint",
+        "status": "In development",
+        "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583087"
+      },
+      "reads": [
+        {
+          "title": "The AI advantage your company can keep",
+          "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/"
+        },
+        {
+          "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
+          "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/"
+        }
+      ],
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 24, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — AI in SharePoint (In development)\n<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583087\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+    },
     {
       "id": "2026-W51",
       "year": 2026,
@@ -21,10 +57,10 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "Federated Copilot Connectors in Microsoft 365 Copilot",
+        "title": "Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions",
         "status": "In development",
-        "description": "<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569212"
+        "description": "<p>Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language – such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" – and Copilot opens the right pages, applies filters, and summarizes key insights.</p> <p>This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions.</p> <p>Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers – cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data.</p> <p>The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release.</p>",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582070"
       },
       "reads": [
         {
@@ -36,7 +72,7 @@
           "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Federated Copilot Connectors in Microsoft 365 Copilot (In development)\n<p>Federated Copilot connectors enable users to securely connect Microsoft Copilot to their favorite third party sources, retrieving data in real-time using the Model Context Protocol (MCP). Federated Copilot connectors do not store or index customer data in Microsoft - access happens in real time using the user’s own identity, while administrators retain full governance and control through the Microsoft 365 Admin Center. With GA, federated Copilot connectors will be supported across Researcher agent and Microsoft 365 Chat, allowing users to bring data into their workflows.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569212\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 17, 2026)\n\nPROMPT OF THE WEEK — Find the signal in my inbox\n\"Review my unread email from the past week and group it into 'Needs my reply', 'FYI', and 'Can wait'. For the first group, draft a one-line suggested reply for each.\"\n\nCOPILOT IN COPILOT CHAT\nUse the work grounding to ask cross-app questions: 'What are the latest updates on [project] from my emails, chats, and files?' Then turn the answer into a Copilot Page to collaborate on it.\n\nFRONTIER SPOTLIGHT — Finance Agent\nGives finance teams and stakeholders a centralized, role-aware view of financial performance with up-to-date, permission-aware insights.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Empower ERP users with Microsoft 365 Copilot Chat, combining ERP and workplace intelligence for fast decisions (In development)\n<p>Microsoft 365 Copilot Chat is now embedded directly in Dynamics 365 finance and operations, giving users a conversational way to navigate, understand, and act on ERP data. Instead of searching through menus or drilling across multiple pages, users can ask questions in natural language – such as \"Why is this account balance high?\" or \"Show the latest status of this requisition.\" – and Copilot opens the right pages, applies filters, and summarizes key insights.</p> <p>This experience combines ERP intelligence from Dynamics 365 with workplace intelligence from Microsoft 365. Users can connect financial tasks with the broader business context from emails, meetings, documents, and Teams conversations, helping them resolve issues faster and make more informed decisions.</p> <p>Copilot also accelerates common Dynamics 365 finance and operations workflows by retrieving balances, summarizing vouchers, highlighting anomalies, tracing document chains, and identifying approval blockers – cutting manual clicks and speeding up investigations. Because the assistant respects security roles and organizational permissions, customers get accurate answers grounded in live ERP data.</p> <p>The experience lives in a side pane inside finance and operations and respects existing security roles and environment boundaries. Admins retain control over rollout and access using standard environment governance. Enablement and licensing details will be documented on Microsoft Learn at release.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582070\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W50",
@@ -57,10 +93,10 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program"
       },
       "roadmap": {
-        "title": "Microsoft Teams: Enhanced Copilot and AI controls for meetings",
+        "title": "Microsoft Teams: Facilitator detects and answers questions",
         "status": "In development",
-        "description": "<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399"
+        "description": "<p>Facilitator now automatically detects open questions raised during a Teams meeting and offers to help answer them using web search. When a participant asks a question (e.g., “What is an LLM?”) and no one answers, Facilitator posts a prompt offering to find an answer. Participants can select “Yes” to have the agent retrieve and share the information.</p>",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=558341"
       },
       "reads": [
         {
@@ -72,7 +108,7 @@
           "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Microsoft Teams: Enhanced Copilot and AI controls for meetings (In development)\n<p>Teams Meetings offer enhanced AI controls for Copilot and AI experiences. Organizers manage who can enable and access AI, while IT admins get a simpler policy model for governing AI across meetings and post-meeting experiences. These updates provide more predictable administration and greater flexibility for compliance and governance scenarios.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577399\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 10, 2026)\n\nPROMPT OF THE WEEK — Draft, then sharpen\n\"Draft a [proposal/update/announcement] about [topic] for [audience]. Keep it under 200 words, confident and concrete. Then give me an alternate version that's more concise and one that's more persuasive.\"\n\nCOPILOT IN TEAMS\nDuring or after a meeting, ask Copilot to 'recap the key points', 'list action items and owners', or 'what was decided about [topic]?'. Catch up on long chats with 'summarize what I missed'.\n\nFRONTIER SPOTLIGHT — Researcher\nA reasoning agent that runs deeper, multi-step research across your work and the web to produce thorough, cited answers for complex questions.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-program\n\nON THE ROADMAP — Microsoft Teams: Facilitator detects and answers questions (In development)\n<p>Facilitator now automatically detects open questions raised during a Teams meeting and offers to help answer them using web search. When a participant asks a question (e.g., “What is an LLM?”) and no one answers, Facilitator posts a prompt offering to find an answer. Participants can select “Yes” to have the agent retrieve and share the information.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=558341\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W49",
@@ -93,10 +129,10 @@
         "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
       },
       "roadmap": {
-        "title": "Power Pages: Plugin support for GitHub Copilot CLI and Claude Code to create and edit traditional sites",
+        "title": "Enhanced M365 Copilot Memory - Copilot is now personalized with work data",
         "status": "In development",
-        "description": "<p>The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web templates, content snippets, basic and multistep forms, lists, table permissions, web roles, and site settings, then upload changes back to their environment using the Power Platform CLI.</p>",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577900"
+        "description": "<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>",
+        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=551195"
       },
       "reads": [
         {
@@ -108,7 +144,7 @@
           "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/"
         }
       ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 3, 2026)\n\nPROMPT OF THE WEEK — Prep me for a 1:1\n\"Using our recent emails, chats, and shared files, prepare me for my 1:1 with [name]. Summarize what we last agreed, what's outstanding, and suggest three thoughtful questions to ask.\"\n\nCOPILOT IN OUTLOOK\nTry 'summarize this email thread', 'draft a reply that politely declines', or 'turn this email into a meeting agenda'. Coaching tips can also score your draft for tone, clarity, and reader sentiment before you send.\n\nFRONTIER SPOTLIGHT — Agentic Copilot in Outlook\nCopilot can carry out multi-step inbox and calendar tasks over time — triaging email, organizing messages, and resolving meeting conflicts.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Power Pages: Plugin support for GitHub Copilot CLI and Claude Code to create and edit traditional sites (In development)\n<p>The Power Pages plugin for GitHub Copilot CLI and Claude Code now supports creating and editing traditional (non-SPA) Power Pages sites. Developers can use natural-language prompts in their AI coding agent to create a new traditional site or download, inspect, and update existing site metadata such as web pages, web templates, content snippets, basic and multistep forms, lists, table permissions, web roles, and site settings, then upload changes back to their environment using the Power Platform CLI.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=577900\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
+      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (December 3, 2026)\n\nPROMPT OF THE WEEK — Prep me for a 1:1\n\"Using our recent emails, chats, and shared files, prepare me for my 1:1 with [name]. Summarize what we last agreed, what's outstanding, and suggest three thoughtful questions to ask.\"\n\nCOPILOT IN OUTLOOK\nTry 'summarize this email thread', 'draft a reply that politely declines', or 'turn this email into a meeting agenda'. Coaching tips can also score your draft for tone, clarity, and reader sentiment before you send.\n\nFRONTIER SPOTLIGHT — Agentic Copilot in Outlook\nCopilot can carry out multi-step inbox and calendar tasks over time — triaging email, organizing messages, and resolving meeting conflicts.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Enhanced M365 Copilot Memory - Copilot is now personalized with work data (In development)\n<p>Copilot now uses M365 activity to provide more relevant, contextual responses. Updated settings make it easier to view and manage what Copilot remembers and your personalization preferences.</p>\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=551195\n\nWORTH A READ\n- The AI advantage your company can keep — https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/\n- Bringing CRM into the flow of work and agents into business process for sales and service teams — https://www.microsoft.com/en-us/copilot/blog/2026/10/08/bringing-crm-into-the-flow-of-work-and-agents-into-business-process-for-sales-and-service-teams/\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     },
     {
       "id": "2026-W48",
@@ -829,42 +865,6 @@
         }
       ],
       "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 16, 2026)\n\nPROMPT OF THE WEEK — Catch me up\n\"I've been out for [N] days. Catch me up on [project/channel]: what changed, what decisions were made, what needs my attention, and anything I was @mentioned in.\"\n\nCOPILOT IN ONENOTE\nAsk Copilot to 'summarize my notes from this section', 'turn these notes into a to-do list', or 'draft a plan based on this brainstorm' to convert messy notes into structured next steps.\n\nFRONTIER SPOTLIGHT — Copilot Notebooks\nPull Teams meetings, Outlook emails, and web content in as sources, then generate richer outputs like Excel worksheets and infographics directly from your notebook.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — [Copilot Extensibility] Users in DoD will be able to use custom engine agents (In development)\nUsers in DoD will be able to use custom engine agents.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=503772\n\nWORTH A READ\n- More control over web grounding with Domain Exclusion for Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/more-control-over-web-grounding-with-domain-exclusion-for/ba-p/4540151\n- Available today: Anthropic Claude Opus 5 in Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/available-today-anthropic-claude-opus-5-in-microsoft-365-copilot/ba-p/4540524\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
-    },
-    {
-      "id": "2026-W28",
-      "year": 2026,
-      "week": 28,
-      "dateLabel": "July 9, 2026",
-      "prompt": {
-        "title": "Build a project tracker",
-        "text": "From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc."
-      },
-      "tip": {
-        "app": "Loop / Pages",
-        "tip": "Promote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content."
-      },
-      "capability": {
-        "name": "Copilot Cowork",
-        "text": "Describe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features"
-      },
-      "roadmap": {
-        "title": "Microsoft Teams: Unified Agent and App Installation Management Across Microsoft 365 and Teams Admin Center",
-        "status": "In development",
-        "description": "Administrators using the Microsoft 365 admin center and Teams admin center will be able to apply app and agent installation changes once and have them consistently enforced across Teams, Outlook, and Microsoft 365 Copilot. Previously, installation changes made in the Microsoft 365 admin center only applied to Outlook and Microsoft 365, while changes made in the Teams admin center only applied to Teams. With this update, app and agent installation is unified across all supported surfaces, enabling a more consistent and streamlined admin experience.",
-        "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567883"
-      },
-      "reads": [
-        {
-          "title": "Available today: Anthropic Claude Opus 5 in Microsoft 365 Copilot",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/available-today-anthropic-claude-opus-5-in-microsoft-365-copilot/ba-p/4540524"
-        },
-        {
-          "title": "1 million documents to 300+agents: Building an enterprise-scale Microsoft 365 Copilot connector",
-          "link": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/1-million-documents-to-300-agents-building-an-enterprise-scale/ba-p/4540155"
-        }
-      ],
-      "copyText": "MICROSOFT 365 COPILOT — CHAMPION WEEKLY (July 9, 2026)\n\nPROMPT OF THE WEEK — Build a project tracker\n\"From these notes, create a project plan: phases, key milestones with target dates, risks with mitigations, and a RACI for the core team. Output it as a table I can paste into a doc.\"\n\nCOPILOT IN LOOP / PAGES\nPromote a great Copilot answer into a Copilot Page, then @mention teammates to co-edit. It's the fastest way to turn an AI draft into shared, living team content.\n\nFRONTIER SPOTLIGHT — Copilot Cowork\nDescribe the outcome you want and Cowork plans the steps and takes action across your files and conversations — completing long-running, multi-step work. Now supports plugins and mobile.\nLearn more: https://www.microsoft.com/en-us/microsoft-365-copilot/frontier-features\n\nON THE ROADMAP — Microsoft Teams: Unified Agent and App Installation Management Across Microsoft 365 and Teams Admin Center (In development)\nAdministrators using the Microsoft 365 admin center and Teams admin center will be able to apply app and agent installation changes once and have them consistently enforced across Teams, Outlook, and Microsoft 365 Copilot. Previously, installation changes made in the Microsoft 365 admin center only applied to Outlook and Microsoft 365, while changes made in the Teams admin center only applied to Teams. With this update, app and agent installation is unified across all supported surfaces, enabling a more consistent and streamlined admin experience.\nDetails: https://www.microsoft.com/en-us/microsoft-365/roadmap?id=567883\n\nWORTH A READ\n- Available today: Anthropic Claude Opus 5 in Microsoft 365 Copilot — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/available-today-anthropic-claude-opus-5-in-microsoft-365-copilot/ba-p/4540524\n- 1 million documents to 300+agents: Building an enterprise-scale Microsoft 365 Copilot connector — https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/1-million-documents-to-300-agents-building-an-enterprise-scale/ba-p/4540155\n\nQuestions? Reach your Copilot Champion. Built for guidance only; references public Microsoft sources."
     }
   ]
 }
