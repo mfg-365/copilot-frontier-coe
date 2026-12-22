@@ -1,13 +1,59 @@
 {
-  "generatedAt": "2026-12-19T16:23:02.335Z",
+  "generatedAt": "2026-12-22T18:37:09.524Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
   "totalCopilotFeatures": 773,
   "counts": {
-    "inDevelopment": 34,
+    "inDevelopment": 35,
     "rollingOut": 2,
-    "launched": 24
+    "launched": 23
   },
   "items": [
+    {
+      "id": 566523,
+      "title": "Microsoft Teams: Facilitator follow-up mode",
+      "description": "<p>Chat naturally with Facilitator without tagging it each time.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Teams",
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "Desktop",
+        "iOS",
+        "Mac",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "April CY2027",
+      "preview": "April CY2027",
+      "modified": "2026-12-22T00:09:31",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=566523"
+    },
+    {
+      "id": 583099,
+      "title": "Microsoft Copilot (Microsoft 365): Cowork for GCC High",
+      "description": "<p>Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-22T00:03:26",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583099"
+    },
     {
       "id": 583361,
       "title": "Microsoft Edge: Separate Copilot conversations across browser tabs",
@@ -1218,52 +1264,6 @@
       "preview": "June CY2026",
       "modified": "2026-12-09T00:12:07",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576746"
-    },
-    {
-      "id": 571637,
-      "title": "Microsoft Copilot (Microsoft 365): Copilot Cowork for GCC",
-      "description": "<p>Copilot Cowork makes it easy to delegate work. Describe the outcome you want and Cowork automatically grounds the work in your emails, meetings, messages, files, and data.</p>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Android",
-        "Desktop",
-        "iOS",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "November CY2026",
-      "preview": "",
-      "modified": "2026-12-09T00:12:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=571637"
-    },
-    {
-      "id": 570427,
-      "title": "Microsoft Teams: Meeting Shared Files",
-      "description": "<p>The new Meeting Shared Files feature allows users to add relevant files and links to their meeting for easy access and to automatically share that content with all meeting participants. AI in the meeting, like the Facilitator agent, uses these files for targeted grounding to answer questions and enhance skill functionality.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Teams",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop",
-        "Mac",
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "February CY2027",
-      "preview": "January CY2027",
-      "modified": "2026-12-09T00:12:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=570427"
     }
   ]
 }
