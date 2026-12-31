@@ -1,13 +1,166 @@
 {
-  "generatedAt": "2026-12-28T21:53:01.690Z",
+  "generatedAt": "2026-12-31T19:21:57.987Z",
   "source": "https://www.microsoft.com/en-us/microsoft-365/roadmap?searchterms=Copilot",
-  "totalCopilotFeatures": 765,
+  "totalCopilotFeatures": 771,
   "counts": {
     "inDevelopment": 36,
     "rollingOut": 2,
     "launched": 22
   },
   "items": [
+    {
+      "id": 583883,
+      "title": "Copilot Studio: Agent triggers for GCCHigh",
+      "description": "<p>Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks.</p> <p>This helps teams reduce manual effort, act sooner, and keep work moving.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-30T00:00:14",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583883"
+    },
+    {
+      "id": 583881,
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+      "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p> <ul> <li>Share from the workflows page or the designer.</li> <li>Review the connections the workflow uses and their permissions before sharing.</li> <li>See who the workflow is shared with when reopening Share.</li> <li>Co-owners can edit and run the workflow.</li> </ul>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583881"
+    },
+    {
+      "id": 583880,
+      "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+      "description": "<p>Makers can share a workflow with other users as co-owners so they can view, edit, and manage it.</p> <ul> <li>Share from the workflows page or the designer.</li> <li>Review the connections the workflow uses and their permissions before sharing.</li> <li>See who the workflow is shared with when reopening Share.</li> <li>Co-owners can edit and run the workflow.</li> </ul>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583880"
+    },
+    {
+      "id": 583879,
+      "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+      "description": "<p>Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "February CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583879"
+    },
+    {
+      "id": 583878,
+      "title": "Copilot Studio: Service principal owner for workflows in GCC",
+      "description": "<p>In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account.</p>",
+      "status": "In development",
+      "products": [
+        "Microsoft Copilot Studio"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "January CY2027",
+      "preview": "",
+      "modified": "2026-12-29T00:15:13",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583878"
+    },
+    {
+      "id": 513284,
+      "title": "Microsoft Copilot (Microsoft 365): Enable Microsoft 365 Copilot Integration with SharePoint Server",
+      "description": "<p>Customers can now connect Microsoft 365 Copilot to SharePoint Server with Copilot connectors to query and manage enterprise documents.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2025",
+      "preview": "",
+      "modified": "2026-12-29T00:09:44",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=513284"
+    },
+    {
+      "id": 515161,
+      "title": "Microsoft Copilot (Microsoft 365): [Copilot Extensibility] Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector",
+      "description": "<p>Customers can connect M365 Copilot with PagerDuty to access escalation policies and on-call schedules with Copilot Connector.</p>",
+      "status": "Launched",
+      "products": [
+        "Microsoft Copilot (Microsoft 365)"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "releasePhase": [
+        "General Availability"
+      ],
+      "availability": "December CY2025",
+      "preview": "",
+      "modified": "2026-12-29T00:08:39",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=515161"
+    },
+    {
+      "id": 582581,
+      "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+      "description": "<p>We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including <strong>GitHub Copilot CLI</strong>, <strong>Claude Code</strong>, <strong>Codex</strong>, <strong>Cursor</strong>, and <strong>OpenCode</strong>.</p> <p>By connecting AI coding assistants to Power Automate for desktop through the Model Context Protocol (MCP), makers can describe what they want to automate in natural language and use AI to build or modify desktop flows.</p> <p><strong>What's new</strong></p> <ul> <li><strong>AI-assisted flow authoring</strong>: Create desktop flows from natural language instructions, reducing the need to manually configure individual actions.</li> <li><strong>Troubleshooting and maintenance:</strong> Use AI coding assistants to understand existing flows, investigate issues, and make changes through natural language instructions.</li> <li><strong>Bring your preferred AI coding assistant:</strong> Connect compatible AI coding CLIs to Power Automate for desktop through the MCP server.</li> <li><strong>Computer use-assisted UI automation authoring:</strong> Leverage the computer use capabilities of supported AI models to interact with applications, identify UI elements, capture selectors, and generate deterministic UI automation actions.</li> <li><strong>Integrated designer terminal:</strong> Access your AI coding CLI directly within the Power Automate for desktop designer to create, modify, and troubleshoot flows without switching between applications.</li> <li></li> </ul> <p><strong>AI-assisted authoring with deterministic execution</strong></p> <p>The MCP server enables makers to use AI during flow creation while retaining traditional RPA execution.<br> For example, an AI coding assistant can use computer use capabilities to identify UI elements and generate corresponding Power Automate for desktop actions. Once created, these actions execute through PAD's automation framework without requiring the AI model to repeat the same interactions at runtime.<br> This approach helps organizations reduce AI consumption during recurring executions while continuing to use their existing Power Automate licensing.</p>",
+      "status": "In development",
+      "products": [
+        "Power Automate"
+      ],
+      "platforms": [
+        "Desktop"
+      ],
+      "releasePhase": [
+        "General Availability",
+        "Preview"
+      ],
+      "availability": "March CY2027",
+      "preview": "February CY2027",
+      "modified": "2026-12-29T00:04:11",
+      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582581"
+    },
     {
       "id": 573362,
       "title": "Dynamics 365 Business Central: Copilot and agents - Enable Microsoft Copilot chat experience",
@@ -1091,169 +1244,6 @@
       "preview": "December CY2026",
       "modified": "2026-12-11T00:03:54",
       "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582070"
-    },
-    {
-      "id": 583087,
-      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
-      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
-      "status": "In development",
-      "products": [
-        "SharePoint",
-        "SharePoint Syntex",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "February CY2027",
-      "preview": "",
-      "modified": "2026-12-11T00:03:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583087"
-    },
-    {
-      "id": 583086,
-      "title": "Microsoft Copilot (Microsoft 365): AI in SharePoint",
-      "description": "<p>AI in SharePoint transforms how teams build solutions, publish content, and organize information using AI. With AI in SharePoint, you start with intent, describe it in natural language, and move directly to working solutions that reflect how your business actually operates. This is a multi-turn, collaborative experience that spans site, page, list, and library creation, configuration, and consumption.</p>",
-      "status": "In development",
-      "products": [
-        "SharePoint",
-        "SharePoint Syntex",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-11T00:03:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583086"
-    },
-    {
-      "id": 583107,
-      "title": "Microsoft Copilot (Microsoft 365): Copilotforce - Salesforce Plugin launched in Microsoft 365 Copilot",
-      "description": "<p>Salesforce in Microsoft Copilot, also known as Copilotforce, is available in public preview. It brings live Salesforce data into supported Microsoft Copilot experiences.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-11T00:02:46",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583107"
-    },
-    {
-      "id": 583106,
-      "title": "Microsoft Copilot (Microsoft 365): Polished HTML reports by default in SharePoint",
-      "description": "<p>When you ask Microsoft Copilot in SharePoint to create an HTML report or dashboard from files in a document library or from a list, Copilot now applies a built-in design skill automatically. Reports get a consistent, professional look: clean layouts, color used to show status and meaning, accessible charts, and clearly formatted numbers. If your organization or site already provides its own design skill or instructions, Copilot uses those instead. No admin action is required.</p>",
-      "status": "In development",
-      "products": [
-        "SharePoint",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "January CY2027",
-      "preview": "",
-      "modified": "2026-12-10T00:09:47",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=583106"
-    },
-    {
-      "id": 582978,
-      "title": "Microsoft Edge: Skills Recorder",
-      "description": "<p>Teach Copilot Cowork a repeatable browser workflow by demonstrating it in Microsoft Edge. Skills Recorder turns your actions into a reusable personal skill that you can review, save, and ask Cowork to run later.</p>",
-      "status": "In development",
-      "products": [
-        "Microsoft Edge",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "March CY2027",
-      "preview": "December CY2026",
-      "modified": "2026-12-10T00:09:47",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=582978"
-    },
-    {
-      "id": 569018,
-      "title": "PowerPoint: Skills in Brand Kit",
-      "description": "<p>Upload skill (.md file) in Brand Kit and use within PPT Copilot</p>",
-      "status": "Launched",
-      "products": [
-        "PowerPoint",
-        "Microsoft Copilot (Microsoft 365)"
-      ],
-      "platforms": [
-        "Desktop"
-      ],
-      "releasePhase": [
-        "General Availability"
-      ],
-      "availability": "October CY2026",
-      "preview": "",
-      "modified": "2026-12-10T00:09:47",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=569018"
-    },
-    {
-      "id": 576851,
-      "title": "Dynamics 365 Customer Service: Copilot and AI innovation - Use Copilot Cowork to orchestrate insights and actions for representatives",
-      "description": "<p>The plugin in Copilot Cowork is available out of the box for service representatives. They can use the Customer Service skills after the administrator enables the plugin for them in Cowork settings. The key capabilities are as follows:</p> <ul> <li><strong>Prioritizes and enriches cases</strong>: Surfaces highest-attention cases with suggested next actions.</li> <li><strong>Reviews for criticality and severity</strong>: Flags cases where severity mismatches actual urgency signals.</li> <li><strong>Briefs case at intake</strong>: One-screen customer, history, prior cases, and SLA snapshot.</li> <li><strong>Summarizes root cause and resolution</strong>: Proposes likely cause and ranked next-step resolutions.</li> <li><strong>Matches knowledge articles</strong>: Matches top articles, flags gaps, updates stale content.</li> <li><strong>Drafts replies</strong>: Generates template-based customer email replies for CSR review.</li> <li><strong>Handles escalations and handoffs</strong>: Detects triggers and assembles escalation packet for next owner.</li> </ul> <p>Business Value:</p> <p>The Customer Service plugin in Copilot Cowork helps service teams boost productivity at scale by offloading complex, multi-step case workflows. It ensures every action is grounded in the right Dynamics 365 environment and enriched with Microsoft 365 context, eliminating manual lookup.<br> The custom skills allow teams to tailor Cowork to their workflows, knowledge sources, and triage rules for more precise assistance. The built-in checkpoints provide human-in-the-loop governance, ensuring accuracy, compliance, and trust before any changes are committed.</p> <h2>Availability</h2> <table> <thead> <tr> <th>Field</th> <th>Value</th> </tr> </thead> <tbody> <tr> <td>Release Channel</td> <td>Monthly</td> </tr> <tr> <td>Version</td> <td>2026 Release Wave 1</td> </tr> <tr> <td>Applies to</td> <td>Model-driven apps</td> </tr> <tr> <td>Feature Scope</td> <td>Users (enabled by admins or makers)</td> </tr> </tbody> </table>",
-      "status": "Launched",
-      "products": [
-        "Microsoft Copilot (Microsoft 365)",
-        "Dynamics 365 Customer Service"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "June CY2026",
-      "preview": "May CY2026",
-      "modified": "2026-12-09T00:44:05",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=576851"
-    },
-    {
-      "id": 581796,
-      "title": "Dynamics 365 Finance: Business Skills for Dynamics 365 Business Performance Planning",
-      "description": "<p>Business skills for Dynamics 365 Business Performance Planning let customer, partner and Copilot agents work directly with Business Performance Planning through Dataverse MCP. Users describe what they need in business terms, and the agent can call the right Business Performance Planning capabilities. They don't need to know cubes, dimensions or any skill names.</p> <p>Design planning models. Model owners and FP&amp;A leads can describe a planning need, such as an annual OPEX budget by legal entity, department, account and month. The agent recommends a model structure, then builds and validates a draft. After the user approves, it publishes the model and loads dimensions from Dataverse. Users can also change drivers, dimensions and settings on published models.</p> <p>Adjust planning data. Planners can review planning data, make supported adjustments and add comments to explain changes, within their Business Performance Planning permissions.</p> <p>When a budget is ready, planners can write it back to Dynamics 365 Finance as draft budget register entries.<br> Each change is shown to the user for review and approval before it is applied. Unsupported requests are declined.</p> <p>Prerequisites: Dataverse MCP connected to the Business Performance Planning environment. Users need Business Performance Planning privileges.</p>",
-      "status": "In development",
-      "products": [
-        "Dynamics 365 Finance"
-      ],
-      "platforms": [
-        "Web"
-      ],
-      "releasePhase": [
-        "General Availability",
-        "Preview"
-      ],
-      "availability": "May CY2027",
-      "preview": "March CY2027",
-      "modified": "2026-12-09T00:12:07",
-      "link": "https://www.microsoft.com/en-us/microsoft-365/roadmap?id=581796"
     }
   ]
 }
